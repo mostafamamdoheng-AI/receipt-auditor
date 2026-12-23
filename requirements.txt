@@ -1,0 +1,23 @@
+# Core CV & Numerics
+opencv-python>=4.12.0,<5.0.0
+numpy>=2.0.0,<2.4.0
+pillow>=10.0.0
+
+# Dataset Loading
+datasets>=2.14.0
+huggingface_hub>=0.20.0
+
+# OCR
+paddlepaddle>=2.6.0
+paddleocr>=2.7.0
+
+# Structured Parsing & LLM Client
+pydantic>=2.5.0
+openai>=1.12.0
+python-dotenv>=1.0.0
+
+# UI
+streamlit>=1.32.0
+
+# Testing
+pytest>=8.0.0
